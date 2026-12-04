@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250" role="img">
+<rect width="400" height="250" fill="#0f2340"/>
+<g stroke="#ffffff10"><line x1="40" y1="0" x2="40" y2="250"/><line x1="80" y1="0" x2="80" y2="250"/><line x1="120" y1="0" x2="120" y2="250"/><line x1="160" y1="0" x2="160" y2="250"/><line x1="200" y1="0" x2="200" y2="250"/><line x1="240" y1="0" x2="240" y2="250"/><line x1="280" y1="0" x2="280" y2="250"/><line x1="320" y1="0" x2="320" y2="250"/><line x1="360" y1="0" x2="360" y2="250"/><line x1="0" y1="40" x2="400" y2="40"/><line x1="0" y1="80" x2="400" y2="80"/><line x1="0" y1="120" x2="400" y2="120"/><line x1="0" y1="160" x2="400" y2="160"/><line x1="0" y1="200" x2="400" y2="200"/></g>
+<g font-family="monospace" font-weight="700" font-size="26"><text x="30" y="85" fill="#8aa0c0">A01-F2-A01</text><text x="30" y="125" fill="#8aa0c0">A02-F2-A01</text><text x="30" y="165" fill="#8aa0c0">A03-F2-A01</text>
+<text x="250" y="85" fill="#ffb347">R13-F2-A01</text><text x="250" y="125" fill="#ffb347">R14-F2-A01</text><text x="250" y="165" fill="#ffb347">R15-F2-A01</text></g>
+<g stroke="#5ec8ff" stroke-width="3" fill="#5ec8ff"><line x1="195" y1="75" x2="235" y2="75"/><polygon points="235,69 247,75 235,81"/><line x1="195" y1="115" x2="235" y2="115"/><polygon points="235,109 247,115 235,121"/><line x1="195" y1="155" x2="235" y2="155"/><polygon points="235,149 247,155 235,161"/></g>
+</svg>
